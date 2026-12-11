@@ -13,6 +13,8 @@
 
 Ange när du ska åka. Motorvärmare räknar ut när varje bils värmare ska starta utifrån utetemperaturen. Vid −5 °C och avresa 07.30 startar värmningen 06.00.
 
+**Säkerhetsuppdatering för Core (orjson).** Kör du Home Assistant Core **2026.12.1 eller äldre**, uppdatera Core till **2026.12.2 eller senare** även om Motorvärmare är uppdaterad. Kontrollera den installerade Core-versionen efter omstart. [Home Assistants säkerhetsmeddelande](https://alerts.home-assistant.io/alerts/orjson/)
+
 ## Installation
 
 <!-- ha-marketplace:exclude-start -->

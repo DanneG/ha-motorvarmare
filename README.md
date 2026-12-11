@@ -13,6 +13,8 @@ English · [Svenska](docs/README.sv.md)
 
 Choose a departure time. Motorvärmare calculates when to switch on each car's heater from the outdoor temperature. At −5 °C, heating starts at 06:00 for a 07:30 departure.
 
+**Core security update (orjson).** If you run Home Assistant Core **2026.12.1 or earlier**, update Core to **2026.12.2 or later**, even if Motorvärmare is up to date. After restarting Home Assistant, check the installed Core version. [Home Assistant security alert](https://alerts.home-assistant.io/alerts/orjson/)
+
 ## Installation
 
 <!-- ha-marketplace:exclude-start -->
